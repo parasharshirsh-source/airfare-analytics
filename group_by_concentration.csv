@@ -1,0 +1,4 @@
+concentration,routes,mean_fare,mean_miles,fare_per_mile
+Competitive (<50%),3921,278.64,1542.856,0.184
+Concentrated (50-80%),6631,258.106,1208.329,0.227
+Dominated (>80%),6607,222.766,938.214,0.267

@@ -1,0 +1,7 @@
+,count,unique,most_common,freq_of_most_common,share_%
+carrier_lg,17468,13,WN,6274,35.9
+carrier_low,17468,13,WN,6983,40.0
+quarter,17502,4,1,5748,32.8
+Year,17502,3,2022,7809,44.6
+city1,17502,107,"Los Angeles, CA (Metropolitan Area)",1931,11.0
+airport_1,17502,131,ORD,633,3.6

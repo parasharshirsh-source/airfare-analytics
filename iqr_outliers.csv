@@ -1,0 +1,6 @@
+variable,lower_fence,upper_fence,n_outliers,pct
+fare,36.0,454.83,305,1.74
+nsmiles,-902.5,3213.5,0,0.0
+passengers,-614.5,1133.5,1656,9.46
+large_ms,-0.11,1.56,0,0.0
+lf_ms,-0.84,1.95,0,0.0
