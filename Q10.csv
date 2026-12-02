@@ -1,0 +1,7 @@
+haul,concentration,records,avg_fare,avg_miles,pct_led_by_wn
+"1 Under 1,000 mi",1 Competitive (<50%),1079,201.78,687.0,23.4
+"1 Under 1,000 mi",2 Concentrated (50-80%),3089,212.14,660.0,27.4
+"1 Under 1,000 mi",3 Dominated (>=80%),4252,201.7,578.0,45.0
+"2 1,000 mi and over",1 Competitive (<50%),2800,307.81,1873.0,23.8
+"2 1,000 mi and over",2 Concentrated (50-80%),3566,298.3,1687.0,32.2
+"2 1,000 mi and over",3 Dominated (>=80%),2373,261.1,1586.0,58.1

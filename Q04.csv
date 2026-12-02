@@ -1,0 +1,5 @@
+distance_band,records,avg_fare,avg_fare_per_mile
+1 Short (<500),2928,189.59,0.556
+2 Medium (500-1000),5492,214.05,0.291
+3 Long (1000-1500),3763,246.37,0.205
+4 Very long (>1500),4976,325.18,0.157

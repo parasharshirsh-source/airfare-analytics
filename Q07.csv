@@ -1,0 +1,5 @@
+business_model,route_quarters,avg_fare,avg_miles,fare_per_mile
+Legacy,9066,276.41,1196.0,0.314
+Low-cost,6871,230.92,1181.0,0.252
+Regional,7,177.18,402.0,0.441
+Ultra-low-cost,1215,149.82,1070.0,0.161

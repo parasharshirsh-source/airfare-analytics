@@ -1,0 +1,6 @@
+carrier_lg,route_id,origin,destination,avg_fare,avg_pax
+UA,EGE-EWR,"Eagle, CO","New York City, NY (Metropolitan Area)",520.82,213.0
+B6,LAX-JFK,"Los Angeles, CA (Metropolitan Area)","New York City, NY (Metropolitan Area)",508.97,6046.0
+DL,LAX-JFK,"Los Angeles, CA (Metropolitan Area)","New York City, NY (Metropolitan Area)",455.06,5853.0
+AA,CLT-SFO,"Charlotte, NC","San Francisco, CA (Metropolitan Area)",420.07,517.0
+WN,CMH-SAN,"Columbus, OH","San Diego, CA",368.42,219.0

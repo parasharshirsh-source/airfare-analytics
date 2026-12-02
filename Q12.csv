@@ -1,0 +1,11 @@
+city_name,state,routes,daily_passengers,avg_daily_revenue_usd,weighted_avg_fare
+"Los Angeles, CA (Metropolitan Area)",CA,220,352263,21713593.0,246.56
+"Chicago, IL",IL,153,347661,19647853.0,226.06
+"Boston, MA (Metropolitan Area)",MA,199,280092,17087784.0,244.03
+"New York City, NY (Metropolitan Area)",NY,160,258282,15927238.0,246.66
+"Dallas/Fort Worth, TX",TX,140,261345,15455806.0,236.56
+"Miami, FL (Metropolitan Area)",FL,76,180792,9827991.0,217.44
+"Houston, TX",TX,106,153964,9106142.0,236.58
+"Atlanta, GA (Metropolitan Area)",GA,35,161766,8659633.0,214.13
+"Denver, CO",CO,25,104745,5715039.0,218.25
+"Las Vegas, NV",NV,24,99387,5063630.0,203.79

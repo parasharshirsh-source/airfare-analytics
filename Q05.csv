@@ -1,0 +1,4 @@
+year,route_quarters,distinct_routes,total_daily_passengers,avg_fare,min_fare,max_fare,passenger_weighted_fare
+2022,7641,2140,2979369,248.15,67.91,956.41,230.64
+2023,7656,2111,3202075,248.76,62.95,794.73,231.83
+2024,1870,1870,743480,255.18,78.81,680.71,238.3

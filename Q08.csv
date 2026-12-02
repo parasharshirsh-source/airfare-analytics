@@ -1,0 +1,15 @@
+carrier_code,carrier_name,business_model,routes_as_largest,routes_as_lowest_fare,avg_fare_when_lowest
+WN,Southwest Airlines,Low-cost,6274,6983,223.09
+AA,American Airlines,Legacy,4174,2736,270.54
+UA,United Airlines,Legacy,2579,1428,241.51
+DL,Delta Air Lines,Legacy,2037,833,265.05
+B6,JetBlue Airways,Low-cost,672,891,199.46
+G4,Allegiant Air,Ultra-low-cost,505,713,104.72
+AS,Alaska Airlines,Legacy,441,533,250.37
+NK,Spirit Airlines,Ultra-low-cost,256,1540,130.83
+F9,Frontier Airlines,Ultra-low-cost,253,1363,120.59
+MX,Breeze Airways,Ultra-low-cost,172,239,114.35
+XP,Avelo Airlines,Ultra-low-cost,68,81,99.06
+SY,Sun Country Airlines,Ultra-low-cost,30,107,167.61
+3M,Silver Airways,Regional,7,21,114.56
+HA,Hawaiian Airlines,Legacy,0,0,

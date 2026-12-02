@@ -1,0 +1,4 @@
+record_status,records,carriers_incl_unknown,null_market_share,avg_share_null_as_0,avg_fare
+Complete,17159,13,0,0.701,249.19
+Zero passengers,309,9,0,0.939,330.04
+Missing carrier data,34,1,34,0.0,244.96

@@ -1,0 +1,16 @@
+route_id,origin,destination,quarter,nsmiles,passengers,fare,carrier_lg
+ORD-PSP,"Chicago, IL","Palm Springs, CA",2,1657,211,372.92,AA
+ORD-PSP,"Chicago, IL","Palm Springs, CA",1,1657,434,354.84,AA
+ORD-ELP,"Chicago, IL","El Paso, TX",4,1237,175,353.09,AA
+ORD-SFO,"Chicago, IL","San Francisco, CA (Metropolitan Area)",2,1855,3100,352.19,UA
+ORD-RNO,"Chicago, IL","Reno, NV",2,1680,171,345.25,UA
+ORD-SMF,"Chicago, IL","Sacramento, CA",2,1790,481,342.05,UA
+ORD-PBI,"Chicago, IL","West Palm Beach/Palm Beach, FL",4,1144,507,333.71,AA
+ORD-TUS,"Chicago, IL","Tucson, AZ",4,1440,337,329.32,AA
+ORD-PBI,"Chicago, IL","West Palm Beach/Palm Beach, FL",1,1144,542,328.98,AA
+ORD-SNA,"Chicago, IL","Los Angeles, CA (Metropolitan Area)",4,1750,968,328.59,UA
+ORD-PBI,"Chicago, IL","West Palm Beach/Palm Beach, FL",2,1144,373,322.82,AA
+ORD-TUS,"Chicago, IL","Tucson, AZ",2,1440,281,322.72,AA
+ORD-SMF,"Chicago, IL","Sacramento, CA",4,1790,444,322.31,UA
+BZN-ORD,"Bozeman, MT","Chicago, IL",3,1198,242,321.17,UA
+ORD-SRQ,"Chicago, IL","Sarasota/Bradenton, FL",4,1050,266,321.0,UA
